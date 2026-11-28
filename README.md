@@ -13,7 +13,7 @@
 [![Output](https://img.shields.io/badge/PNG-1536x2048-16845b)](references/quality_gate.md)
 [![Tests](https://github.com/xiaokangxxs/xiaokangxxs-portrait-to-art-toy/actions/workflows/test.yml/badge.svg)](https://github.com/xiaokangxxs/xiaokangxxs-portrait-to-art-toy/actions)
 
-<p><img src="assets/examples/gallery-preview.webp" alt="CITY MUSE · DENIM DAYS · STAR VOYAGER — three art toy poster examples" width="100%"></p>
+<p><img src="assets/examples/gallery.png" alt="CITY MUSE · DENIM DAYS · STAR VOYAGER — three art toy poster examples" width="100%"></p>
 
 **将真实人像转化为具有个人辨识度、真实商品摄影质感及高级平面设计的「原照 × 搪胶收藏玩偶」海报。**
 
@@ -50,7 +50,9 @@ npx skills add xiaokangxxs/xiaokangxxs-portrait-to-art-toy
 
 ## 效果预览
 
-![三款原创效果图预览](assets/examples/gallery-preview.webp)
+[![三款原创高清效果图](assets/examples/gallery.png)](assets/examples/gallery.png)
+
+[查看高清 PNG 原图](assets/examples/gallery.png)
 
 | Edition | 主题 | 设计细节 |
 | --- | --- | --- |
@@ -58,7 +60,7 @@ npx skills add xiaokangxxs/xiaokangxxs-portrait-to-art-toy
 | 02 · DENIM DAYS | 休闲男性 | 蓝色牛仔夹克、白色内搭、自然街景 |
 | 03 · STAR VOYAGER | 原创动漫角色 | 星星帽、青色发束、奇幻旅行装备 |
 
-以上为原创 AI 生成的概念海报缩略预览，非真实商品照片，不包含用户私人照片。它们展示目标风格，不代表已通过独立合成流程的全部质量验收。更多说明见 [示例目录](examples/README.md)。
+以上为原创 AI 生成的概念海报高清原图，非真实商品照片，不包含用户私人照片。它们展示目标风格，不代表已通过独立合成流程的全部质量验收。更多说明见 [示例目录](examples/README.md)。
 
 ## 为什么做这个 Skill
 
