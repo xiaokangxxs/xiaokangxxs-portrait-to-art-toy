@@ -1,0 +1,3 @@
+# Privacy / 隐私
+
+Treat source portraits and derived likenesses as private. Do not commit them, telemetry, EXIF location, API keys or generated outputs to a public repository without explicit permission. Public examples must be synthetic or specifically authorized. Local composition requires no network. Model-based generation may use the user's configured image service; do not promise fully offline generation. Do not infer identities or sensitive attributes from portraits. Do not collect uploads automatically.
