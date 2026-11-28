@@ -50,6 +50,8 @@ npx skills add xiaokangxxs/xiaokangxxs-portrait-to-art-toy
 
 ## 效果预览
 
+### 半身人像系列 · Portrait Collection
+
 [![三款原创高清效果图](assets/examples/gallery.png)](assets/examples/gallery.png)
 
 [查看高清 PNG 原图](assets/examples/gallery.png)
@@ -59,6 +61,20 @@ npx skills add xiaokangxxs/xiaokangxxs-portrait-to-art-toy
 | 01 · CITY MUSE | 都市女性 | 米色外套、波浪短发、金色耳饰、暖调咖啡馆 |
 | 02 · DENIM DAYS | 休闲男性 | 蓝色牛仔夹克、白色内搭、自然街景 |
 | 03 · STAR VOYAGER | 原创动漫角色 | 星星帽、青色发束、奇幻旅行装备 |
+
+### 全身人像系列 · Full-body Collection
+
+[![全身人像三款高清效果图](assets/examples/gallery-fullbody.png)](assets/examples/gallery-fullbody.png)
+
+[查看全身系列高清 PNG 原图](assets/examples/gallery-fullbody.png)
+
+| Edition | 主题 | 全身造型细节 |
+| --- | --- | --- |
+| 04 · URBAN TAILOR | 都市男性 | 深色长款大衣、针织内搭、宽松长裤、白色运动鞋及背包 |
+| 05 · SAGE STROLL | 自然风女性 | 米色外套、鼠尾草绿长裙、棕色手提包及短靴 |
+| 06 · COMPASS QUEST | 原创动漫角色 | 银色发束、青蓝披风、罗盘挎包、旅行装备及长靴 |
+
+全身系列重点展示从头到脚的完整构图、服装层次、鞋履、配饰与姿态还原，延续原有半身系列的设计语言。
 
 以上为原创 AI 生成的概念海报高清原图，非真实商品照片，不包含用户私人照片。它们展示目标风格，不代表已通过独立合成流程的全部质量验收。更多说明见 [示例目录](examples/README.md)。
 
