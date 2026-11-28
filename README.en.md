@@ -10,7 +10,7 @@
 [![Agent](https://img.shields.io/badge/Agent-Agnostic-blueviolet)](docs/INSTALL.md)
 [![Output](https://img.shields.io/badge/PNG-1536x2048-16845b)](references/quality_gate.md)
 
-<img src="assets/examples/gallery-preview.webp" alt="City Muse, Denim Days and Star Voyager — art toy poster gallery" width="100%">
+<img src="assets/examples/gallery.png" alt="City Muse, Denim Days and Star Voyager — art toy poster gallery" width="100%">
 
 **Turn portraits into recognizable designer vinyl collectible posters with premium product photography and editorial typography.**
 
@@ -38,7 +38,9 @@ An image-capable agent is required. For agents without directory Skill support, 
 
 ## Gallery
 
-![Three original concept poster previews](assets/examples/gallery-preview.webp)
+[![Three original full-resolution concept posters](assets/examples/gallery.png)](assets/examples/gallery.png)
+
+[View the full-resolution PNG](assets/examples/gallery.png)
 
 | Edition | Theme | Details |
 | --- | --- | --- |
@@ -46,7 +48,7 @@ An image-capable agent is required. For agents without directory Skill support, 
 | 02 · DENIM DAYS | Casual man | Blue denim, white tee, city background |
 | 03 · STAR VOYAGER | Original anime character | Star hat, teal hair, fantasy travel outfit |
 
-These original AI-generated concept thumbnails illustrate the target aesthetic, not manufactured merchandise or certified end-to-end compositor outputs. No private user portraits are included. See [examples](examples/README.md).
+These original AI-generated concept poster images illustrate the target aesthetic, not manufactured merchandise or certified end-to-end compositor outputs. No private user portraits are included. See [examples](examples/README.md).
 
 ## Features
 
