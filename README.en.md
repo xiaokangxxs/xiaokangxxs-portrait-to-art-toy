@@ -38,6 +38,8 @@ An image-capable agent is required. For agents without directory Skill support, 
 
 ## Gallery
 
+### Portrait Collection
+
 [![Three original full-resolution concept posters](assets/examples/gallery.png)](assets/examples/gallery.png)
 
 [View the full-resolution PNG](assets/examples/gallery.png)
@@ -47,6 +49,20 @@ An image-capable agent is required. For agents without directory Skill support, 
 | 01 · CITY MUSE | Urban woman | Cream jacket, wavy hair, gold earrings |
 | 02 · DENIM DAYS | Casual man | Blue denim, white tee, city background |
 | 03 · STAR VOYAGER | Original anime character | Star hat, teal hair, fantasy travel outfit |
+
+### Full-body Collection
+
+[![Three full-body art toy concept posters](assets/examples/gallery-fullbody.png)](assets/examples/gallery-fullbody.png)
+
+[View the full-resolution PNG](assets/examples/gallery-fullbody.png)
+
+| Edition | Theme | Full-body details |
+| --- | --- | --- |
+| 04 · URBAN TAILOR | Urban man | Long dark coat, knitwear, relaxed trousers, white sneakers and backpack |
+| 05 · SAGE STROLL | Natural-style woman | Cream jacket, sage dress, brown handbag and ankle boots |
+| 06 · COMPASS QUEST | Original anime adventurer | Silver hair, teal cloak, compass satchel, travel gear and tall boots |
+
+The full-body collection emphasizes head-to-toe composition, layered outfits, footwear, accessories and poses while retaining the portrait collection's design language.
 
 These original AI-generated concept poster images illustrate the target aesthetic, not manufactured merchandise or certified end-to-end compositor outputs. No private user portraits are included. See [examples](examples/README.md).
 
